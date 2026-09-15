@@ -1,0 +1,123 @@
+---
+import Base from '../layouts/Base.astro';
+---
+
+<Base
+  title="Privacy Policy | Wisconsin Tech Solutions"
+  description="Wisconsin Tech Solutions LLC privacy policy. We do not collect, store, sell or share personal data."
+>
+  <section class="section">
+    <div class="shell" style="max-width: 780px;">
+      <span class="eyebrow">Legal</span>
+      <h1>Privacy Policy</h1>
+      <p class="lead">
+        We do not collect, store, sell or share personal data. Our software is used internally by us, on our
+        own machines, to publish our own content to our own accounts.
+      </p>
+      <p class="policy-date">Last updated 15 September 2026</p>
+
+      <h2>Who we are</h2>
+      <p>
+        Wisconsin Tech Solutions LLC (&ldquo;we&rdquo;, &ldquo;us&rdquo;) is a Wisconsin limited liability
+        company. Contact us at <a href="mailto:projects@wi-ts.com">projects@wi-ts.com</a>.
+      </p>
+
+      <h2>What this policy covers</h2>
+      <p>
+        This policy covers this website and the internal software we operate, including our API Client that
+        publishes our own livestream recordings to our own YouTube channel.
+      </p>
+
+      <h2>Data we collect</h2>
+      <p>
+        <strong>None.</strong> This website does not use cookies, analytics, trackers or embedded third-party
+        scripts, and it has no forms, accounts or logins. We do not collect personal information from visitors.
+      </p>
+      <p>
+        Our internal API Client has no users other than ourselves. It does not collect, receive, store or
+        process personal data belonging to any other person.
+      </p>
+
+      <h2>Our use of Google and YouTube APIs</h2>
+      <p>
+        Our API Client uses YouTube API Services to publish and manage <em>our own</em> content on
+        <em>our own</em> YouTube channel. It authenticates as the channel owner using Google OAuth 2.0 and
+        accesses no other account.
+      </p>
+      <ul>
+        <li>We access only our own channel, our own videos and our own playlists.</li>
+        <li>
+          We do not access, download, scrape, store or process data belonging to any other YouTube user,
+          channel or viewer.
+        </li>
+        <li>
+          We do not use YouTube data for advertising, profiling or any analysis of individuals, and we do not
+          share it with anyone.
+        </li>
+        <li>
+          OAuth tokens are stored only on our own machine, are never transmitted to any third party, and are
+          used solely to authenticate our own requests.
+        </li>
+      </ul>
+      <p>
+        In using YouTube API Services, our client is subject to the
+        <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a>. Google&rsquo;s
+        handling of data is described in the
+        <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>.
+      </p>
+
+      <h2>Revoking access</h2>
+      <p>
+        Access granted to our API Client can be revoked at any time through the
+        <a href="https://myaccount.google.com/permissions" rel="noopener">Google security settings page</a>.
+      </p>
+
+      <h2>Data retention and deletion</h2>
+      <p>
+        We retain no personal data, so there is none to delete. Recordings of our own broadcasts are kept on
+        our own equipment and are our own content. If you believe we hold information about you, write to
+        <a href="mailto:projects@wi-ts.com">projects@wi-ts.com</a> and we will respond.
+      </p>
+
+      <h2>Children</h2>
+      <p>Our software is not directed at children and collects no data from anyone.</p>
+
+      <h2>Changes</h2>
+      <p>If this policy changes, the revised version will be posted here with an updated date.</p>
+
+      <p class="policy-foot"><a href="/terms">Terms of Service</a></p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  h2 {
+    margin-top: 2.75rem;
+    font-size: 1.05rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--fg-muted);
+  }
+
+  .policy-date {
+    color: var(--fg-subtle);
+    font-size: 0.9rem;
+    margin-top: -0.25rem;
+  }
+
+  ul {
+    padding-left: 1.15rem;
+    color: var(--fg-muted);
+  }
+
+  li {
+    margin: 0.35rem 0;
+  }
+
+  .policy-foot {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.9rem;
+  }
+</style>

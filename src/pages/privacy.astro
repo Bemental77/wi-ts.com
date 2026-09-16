@@ -14,7 +14,7 @@ import Base from '../layouts/Base.astro';
         We do not collect, store, sell or share personal data. Our software is used internally by us, on our
         own machines, to publish our own content to our own accounts.
       </p>
-      <p class="policy-date">Last updated 15 September 2026</p>
+      <p class="policy-date">Last updated 16 September 2026</p>
 
       <h2>Who we are</h2>
       <p>
@@ -72,10 +72,27 @@ import Base from '../layouts/Base.astro';
         <a href="https://myaccount.google.com/permissions" rel="noopener">Google security settings page</a>.
       </p>
 
-      <h2>Data retention and deletion</h2>
+      <h2>What we store, and for how long</h2>
       <p>
-        We retain no personal data, so there is none to delete. Recordings of our own broadcasts are kept on
-        our own equipment and are our own content. If you believe we hold information about you, write to
+        We retain no personal data belonging to anyone else. The only data our API Client keeps is data about
+        <em>our own</em> account, held on our own machine:
+      </p>
+      <ul>
+        <li>
+          <strong>OAuth tokens for our own Google account</strong>, used solely to authenticate our own
+          requests. The short-lived access token is refreshed roughly hourly; the refresh token is kept until
+          it is replaced or access is revoked.
+        </li>
+        <li>
+          <strong>The video and playlist identifiers of our own uploads</strong>, kept only so that re-running
+          the tool does not upload the same recording twice. These are rewritten on every run, so nothing is
+          held without being refreshed for longer than 30 calendar days.
+        </li>
+      </ul>
+      <p>
+        <strong>If access is revoked, we delete all API Data relating to that authorization within 30 calendar
+        days.</strong> Recordings of our own broadcasts are kept on our own equipment and are our own content.
+        If you believe we hold information about you, write to
         <a href="mailto:projects@wi-ts.com">projects@wi-ts.com</a> and we will respond.
       </p>
 
